@@ -16,9 +16,12 @@ This project analyzes hourly air quality data (`AirQualityUCI.csv`) using Python
 
 ### 1. Data Cleaning Check
 ![Cleaning Check](cleaning_check.png)
+<img width="1211" height="501" alt="image" src="https://github.com/user-attachments/assets/d908fd7a-6092-474f-8168-a013e420af79" />
 
 ### 2. Hourly Pollution Trend
 ![Hourly Trend](hourly_chart.png)
+<img width="877" height="490" alt="image" src="https://github.com/user-attachments/assets/b94a4fd8-49a4-4c8e-a983-c49ad1ac62c6" />
 
 ### 3. Monthly Pollution Trend
 ![Monthly Trend](monthly_chart.png)
+<img width="898" height="501" alt="image" src="https://github.com/user-attachments/assets/f2acc051-3e17-4b9d-8af7-705cf23c3b63" />
